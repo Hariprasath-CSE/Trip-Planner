@@ -1,0 +1,17 @@
+com\tripplanner\dto\AuthRequest.class
+com\tripplanner\model\Trip.class
+com\tripplanner\repository\TripRepository.class
+com\tripplanner\controller\AuthController.class
+com\tripplanner\security\CorsConfig.class
+com\tripplanner\dto\AuthResponse.class
+com\tripplanner\service\TripService.class
+com\tripplanner\service\UserService.class
+com\tripplanner\controller\MyTripController.class
+com\tripplanner\repository\MyTripRepository.class
+com\tripplanner\TripPlannerApplication.class
+com\tripplanner\model\MyTrip.class
+com\tripplanner\model\User.class
+com\tripplanner\service\MyTripService.class
+com\tripplanner\repository\UserRepository.class
+com\tripplanner\controller\TripController.class
+com\tripplanner\dto\RegisterRequest.class

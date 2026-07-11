@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --animate-fade-up: fade-up 0.7s ease both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.14), transparent 34rem),
+    radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.12), transparent 30rem),
+    #f8fafc;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.16), transparent 34rem),
+    radial-gradient(circle at bottom right, rgba(251, 191, 36, 0.08), transparent 30rem),
+    #020617;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8;
+  }
+
+  .page-shell {
+    @apply mx-auto min-h-[calc(100vh-280px)] max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8;
+  }
+
+  .auth-shell {
+    @apply grid min-h-[calc(100vh-220px)] place-items-center bg-[linear-gradient(135deg,rgba(15,118,110,0.14),rgba(245,158,11,0.12))] px-4 py-16 dark:bg-[linear-gradient(135deg,rgba(15,118,110,0.18),rgba(15,23,42,0.8))];
+  }
+
+  .section-heading {
+    @apply mx-auto max-w-3xl text-center;
+  }
+
+  .section-heading h2 {
+    @apply mt-3 text-3xl font-black tracking-tight text-slate-950 dark:text-white sm:text-4xl;
+  }
+
+  .eyebrow {
+    @apply text-sm font-black uppercase tracking-[0.22em] text-teal-700 dark:text-teal-300;
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-white/60 bg-white/75 shadow-xl shadow-slate-900/5 backdrop-blur-xl dark:border-white/10 dark:bg-white/10 dark:shadow-black/20;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-teal-600 font-black text-white shadow-xl shadow-teal-600/25 transition duration-300 hover:-translate-y-0.5 hover:bg-teal-700 focus:outline-none focus:ring-4 focus:ring-teal-300 dark:bg-teal-400 dark:text-slate-950 dark:hover:bg-teal-300;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-slate-200 bg-white font-bold text-slate-700 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-700 dark:border-white/10 dark:bg-white/10 dark:text-slate-100 dark:hover:border-teal-300;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center rounded-full bg-rose-600 font-black text-white shadow-lg shadow-rose-600/20 transition duration-300 hover:-translate-y-0.5 hover:bg-rose-700 focus:outline-none focus:ring-4 focus:ring-rose-200;
+  }
+
+  .footer-title {
+    @apply text-sm font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400;
+  }
+
+  .form-label {
+    @apply mb-2 block text-sm font-black uppercase tracking-[0.16em] text-slate-500 dark:text-slate-400;
+  }
+
+  .form-input {
+    @apply w-full rounded-2xl border border-slate-200 bg-white/80 px-4 py-3 font-semibold text-slate-900 outline-none transition focus:border-teal-400 focus:ring-4 focus:ring-teal-100 dark:border-white/10 dark:bg-slate-950/60 dark:text-white dark:focus:ring-teal-400/20;
+  }
+}

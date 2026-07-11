@@ -1,0 +1,17 @@
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\controller\AuthController.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\controller\MyTripController.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\controller\TripController.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\dto\AuthRequest.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\dto\AuthResponse.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\dto\RegisterRequest.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\model\MyTrip.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\model\Trip.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\model\User.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\repository\MyTripRepository.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\repository\TripRepository.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\repository\UserRepository.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\security\CorsConfig.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\service\MyTripService.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\service\TripService.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\service\UserService.java
+D:\Academics\Trip planner\backend\src\main\java\com\tripplanner\TripPlannerApplication.java
